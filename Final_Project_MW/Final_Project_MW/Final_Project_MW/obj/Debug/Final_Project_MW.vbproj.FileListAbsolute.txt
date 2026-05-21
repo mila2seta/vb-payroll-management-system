@@ -1,0 +1,30 @@
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.exe.config
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.exe
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.pdb
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.xml
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.AssemblyReference.cache
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmMain.resources
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.Resources.resources
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.GenerateResource.cache
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.CoreCompileInputs.cache
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.exe
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.xml
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.pdb
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.exe.config
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmHourly.resources
+C:\VB_Projects\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmSalaried.resources
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.exe.config
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.exe
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.pdb
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\bin\Debug\Final_Project_MW.xml
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.AssemblyReference.cache
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.exe.config
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmHourly.resources
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmMain.resources
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.frmSalaried.resources
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.Resources.resources
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.GenerateResource.cache
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.vbproj.CoreCompileInputs.cache
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.exe
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.xml
+C:\Users\mila4\OneDrive\Documents\Cincinnati State\2 Spring 2026\Programming 1\Week 14 and 15 final\Activity\На сдачу\Final_Project_MW\Final_Project_MW\Final_Project_MW\obj\Debug\Final_Project_MW.pdb
